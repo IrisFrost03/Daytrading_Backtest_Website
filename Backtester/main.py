@@ -23,7 +23,7 @@ with open(candle_data) as csvfile:
         close_price = float(row["close"])
 
         # needed to convert to the UNIX time for the lightweight charts
-        dt = datetime.strptime(row["datetime"], "%Y-%m-%d %H:%M:%S")
+        dt = datetime.strptime(row["datetime"], "%Y-%m-%dT%H:%M:%S")
         unix_time = int(dt.timestamp())
 
         #determine whether bullish or bearish candle
