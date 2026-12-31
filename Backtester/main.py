@@ -2,7 +2,8 @@
 
 # Headers
 import csv
-from asyncio.windows_events import NULL
+from datetime import datetime
+import json
 
 # Import 5-minute data
 candle_data = "MarketData\MGC_5min_20260120_20260415.csv"
@@ -21,6 +22,10 @@ with open(candle_data) as csvfile:
         open_price = float(row["open"])
         close_price = float(row["close"])
 
+        # needed to convert to the UNIX time for the lightweight charts
+        dt = datetime.strptime(row["datetime"], "%Y-%m-%d %H:%M:%S")
+        unix_time = int(dt.timestamp())
+
         #determine whether bullish or bearish candle
         if open_price > close_price: #if open > close ... bearish
             candleType= "bearish"
@@ -30,7 +35,7 @@ with open(candle_data) as csvfile:
             candleType= "neither"
 
         candle = {  #create candle per row with data
-            "time": row["datetime"],
+            "time": unix_time,
             "open": open_price,
             "high": row["high"],
             "low": row["low"],
@@ -50,3 +55,7 @@ with open(candle_data) as csvfile:
         print("Close:", candle["close"])
         print("Direction:", candle["candleType"])
         pass
+
+    #now i need the candles into a json to be worked with:
+    with open("frontend/candles.json", "w") as f:
+        json.dump(candles, f)
