@@ -1,9 +1,16 @@
 # 12/30/26
-As a Honors Comp Sci University student, classes have filled much of my time, but in the last few weeks I was able to make some progress on self-learning Python from scratch using freecodecamp.org.
+Today I got to actually initializing and working with the data.
+
+I decided that the best way for me to learn to develop an application like this, isn't to learn all of Python first, but to dive head-first. So this is what I did today (and into December 31st, since it is past midnight at this point):
+
+1. Fixed file directories
+2. Imported numpy and pandas
+3. Created the project .py file
+4. Wrote initial script to work with the raw data within each row of my data file
+5. Created checks for bearish vs bullish candles
 
 Progress as of today:
 <img width="581" height="89" alt="image" src="https://github.com/user-attachments/assets/30b6ad33-9a40-4415-9864-2fcf0ccaba46" />
 
-I'm finding this to be a bit time consuming to learn each method in the step by step nature, but I do find it the best for my quality of learning. Many of the topics such as "Object-oriented Programming (OOP)" and "Data Structures"
-
-Either way, I'm pretty happy with the progress that has been made. 
+Next Steps:
+1. Work with TradingView Charts to display the data
