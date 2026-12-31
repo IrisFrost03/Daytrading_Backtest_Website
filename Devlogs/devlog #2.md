@@ -10,7 +10,8 @@ I decided that the best way for me to learn to develop an application like this,
 5. Created checks for bearish vs bullish candles
 
 Progress as of today:
-<img width="581" height="89" alt="image" src="https://github.com/user-attachments/assets/30b6ad33-9a40-4415-9864-2fcf0ccaba46" />
+<img width="599" height="595" alt="image" src="https://github.com/user-attachments/assets/db76685d-b44a-4faf-862d-7e0e2ffa2090" />
+
 
 Next Steps:
 1. Work with TradingView Charts to display the data
